@@ -62,3 +62,9 @@ Version 16.11: Hometree navigation uses the existing Sarentu mark. Other content
 Version 16.12: Hometree navigation uses the approved white artwork; header and app branding unchanged.
 
 Version 16.13: normalized navigation icon artwork to equal maximum visible dimensions, centered in identical square canvases; no design changes.
+
+Songcord update: separate fifth tab, one bead per completed workbook unit. Add your original TorukSC TTF beside index.html before uploading. Update existing hosting at the same URL to retain local progress.
+
+Font fix: extract your original font ZIP and copy torukscregular-z8ma1.ttf into this folder before uploading. Run Add-Toruk-Font.ps1 on Windows if preferred. The updated service worker refreshes the old cache.
+
+Ambience: The People's Cry (user supplied MP3). Use Music in the header to start or pause, adjust volume, and enable offline caching. Only publish audio if you have permission. Font remains a separate local file as before.
