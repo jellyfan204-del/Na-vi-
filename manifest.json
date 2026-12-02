@@ -1,22 +1,218 @@
-{
-  "name": "Na'vi tireafya'o",
-  "short_name": "Na'vi tireafya'o",
-  "id": "./",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#100d2b",
-  "theme_color": "#100d2b",
-  "icons": [
-    {
-      "src": "icon192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
-}
+[
+  {
+    "symbol": "a",
+    "target_ipa": "a",
+    "file": "a.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "ä",
+    "target_ipa": "æ",
+    "file": "ae.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "e",
+    "target_ipa": "ɛ",
+    "file": "e.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "i",
+    "target_ipa": "i",
+    "file": "i.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "ì",
+    "target_ipa": "ɪ",
+    "file": "ih.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "o",
+    "target_ipa": "o",
+    "file": "o.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "u",
+    "target_ipa": "u",
+    "file": "u.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "aw",
+    "target_ipa": "aw",
+    "file": "aw.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "ay",
+    "target_ipa": "aj",
+    "file": "ay.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "ew",
+    "target_ipa": "ɛw",
+    "file": "ew.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "ey",
+    "target_ipa": "ɛj",
+    "file": "ey.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": null
+  },
+  {
+    "symbol": "f",
+    "target_ipa": "f",
+    "file": "f.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "h",
+    "target_ipa": "h",
+    "file": "h.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "k",
+    "target_ipa": "k",
+    "file": "k.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "l",
+    "target_ipa": "l",
+    "file": "l.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "m",
+    "target_ipa": "m",
+    "file": "m.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "n",
+    "target_ipa": "n",
+    "file": "n.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "ng",
+    "target_ipa": "ŋ",
+    "file": "ng.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "p",
+    "target_ipa": "p",
+    "file": "p.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "r",
+    "target_ipa": "ɾ",
+    "file": "r.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "s",
+    "target_ipa": "s",
+    "file": "s.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "t",
+    "target_ipa": "t",
+    "file": "t.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "ts",
+    "target_ipa": "ts",
+    "file": "ts.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "v",
+    "target_ipa": "v",
+    "file": "v.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "w",
+    "target_ipa": "w",
+    "file": "w.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "y",
+    "target_ipa": "j",
+    "file": "y.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  },
+  {
+    "symbol": "z",
+    "target_ipa": "z",
+    "file": "z.mp3",
+    "synthetic": true,
+    "verified": false,
+    "carrier": "a"
+  }
+]
