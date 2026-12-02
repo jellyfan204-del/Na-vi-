@@ -68,5 +68,3 @@ Songcord update: separate fifth tab, one bead per completed workbook unit. Add y
 Font fix: extract your original font ZIP and copy torukscregular-z8ma1.ttf into this folder before uploading. Run Add-Toruk-Font.ps1 on Windows if preferred. The updated service worker refreshes the old cache.
 
 Ambience: The People's Cry (user supplied MP3). Use Music in the header to start or pause, adjust volume, and enable offline caching. Only publish audio if you have permission. Font remains a separate local file as before.
-
-Version 17 Learning & Daily Quests: replace existing files on the same origin. Keep your separately supplied torukscregular-z8ma1.ttf in the root. Vowel bank expanded from workbook pronunciation table; other topics reuse existing banks with variants. Daily quests reset by local date. Native widget not included. Browser/device testing pending.
