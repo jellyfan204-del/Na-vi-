@@ -1,0 +1,160 @@
+/* Version 19.36 — The Ways of the Na’vi
+ * Original summaries and exercises based on the 14 supplied cultural PDFs.
+ * Source references use PDF part number and page within that PDF (1-based).
+ * Workbook chapter numbers are not cultural PDF page numbers.
+ */
+const ways1936 = [
+{ id:'seeing', page:7, title:'Seeing one another', sources:[[2,7]],
+ text:'For the Na’vi, physically seeing something and truly recognizing another being are different ideas. A greeting can express an openness to understanding the other person, not merely an observation. This is the significance of Oel ngati kameie.',
+ words:[['kame','see (in the deeper sense)'],['tse’a','see physically'],['Oel ngati kameie','I See you']],
+ quiz:['Which idea is expressed by the deeper sense of seeing?','Recognizing and understanding another being','Looking at a distant object','Counting the people present'], images:[6160,6163,6162]},
+{ id:'bond', page:11, title:'The living bond', sources:[[1,12],[1,13]],
+ text:'The braided covering of a Na’vi queue protects a living extension of the nervous system. When compatible neural structures connect, a Na’vi can exchange sensory information with another life form. The connection also makes communion with the living network of Pandora possible.',
+ words:[['kuru','queue'],['tsaheylu','neural bond'],['tswin','queue (another term)']],
+ quiz:['What does the braid protect?','A neural structure','A woven songcord','A musical instrument'], images:[6170,6173], clip:'jake-easy-boy', watch:'Observe the rider and animal. What does this scene suggest about the importance of a relationship between them? No dialogue transcription is required.'},
+{ id:'balance', page:13, title:'Living in balance', sources:[[2,3],[2,6]],
+ text:'Many clans value taking only what they need, repairing possessions and gathering without destroying the plants they rely on. Their shared laws prohibit stacking stone upon stone, using the turning wheel and using metals from the ground. These customs reflect a commitment to the living world.',
+ words:[['meoauniaea','living in harmony with nature'],['rey’eng','Balance of Life'],['Eywa','the Na’vi deity']],
+ quiz:['Which action reflects this philosophy?','Repairing a useful object rather than discarding it','Harvesting more than the clan needs','Destroying healthy trees for convenience'], images:[6169,6164]},
+{ id:'clans', page:17, title:'Clan and kinship', sources:[[2,17],[3,18],[4,8]],
+ text:'A clan has its own skills and traditions. Its leadership often includes a clan leader and a spiritual leader. The Sarentu were travelling storytellers who learned the ways of different clans and helped resolve disagreements. In Omatikaya communities, families with new babies receive food from other clan members.',
+ words:[['olo’','clan'],['olo’eyktan','clan leader'],['tsahìk','spiritual leader'],['tsakarem','spiritual leader in training']],
+ quiz:['Why do other clan members offer food to a family with a new baby?','To support the parents and the next generation','To demand payment later','To keep the family away from the clan'],images:[6160,6167]},
+{ id:'hunt', page:20, title:'Respect for the hunt', sources:[[4,5],[9,4],[10,13]],
+ text:'The hunt provides food for the community. Hunting songs express respect for prey, and cooking equipment is kept in good condition as a sign of respect for both animal and hunter. Among the Omatikaya, a personal bow is a symbol of adulthood.',
+ words:[['tsko','bow'],['swizaw','arrow'],['tukru','spear']],
+ quiz:['Why is cooking equipment carefully maintained?','To honour the animal and hunter','To decorate a permanent stone building','To avoid sharing food'],images:[6159,6168],clip:'squawking',watch:'Notice the interaction with Pandora’s wildlife. Think about the difference between observing an animal and understanding its behaviour.'},
+{ id:'food', page:24, title:'Food for the community', sources:[[4,13],[4,18],[5,3]],
+ text:'Na’vi food categories distinguish animal products, fruit, vegetables, fungi, seeds and flour-based foods. A rare canopy fruit is considered a treat. Offering it to a friend shows affection; a customary response is to decline and let the finder enjoy it.',
+ words:[['mauti','fruit'],['payoang','fish'],['fkxen','vegetables'],['utumauti','canopy fruit']],
+ quiz:['What is the customary response to an offer of a rare canopy fruit?','Politely decline so the finder can enjoy it','Demand another fruit','Throw the fruit away']},
+{ id:'weaving', page:26, title:'Weaving and community', sources:[[6,11],[6,15],[3,12]],
+ text:'Looms are central to Omatikaya and Aranahe textile traditions. A loom can produce fabric, mats and hammocks. Aranahe weavers use silk from already-hatched kinglor cocoons. Woven family hammocks are made to be both flexible and strong.',
+ words:[['’ewrang','loom'],['sa’ewrang','mother loom'],['nivi','hammock'],['swaynivi','family hammock']],
+ quiz:['When do the Aranahe harvest kinglor silk?','After the cocoon has hatched','Before the insect can hatch','Only after a flood']},
+{ id:'wind', page:28, title:'Reading the wind', sources:[[10,1],[6,8],[3,2]],
+ text:'Zeswa wind flutes respond to air currents across the Upper Plains. Their tones recall the low voices of zakru. The travelling Tìlalim also depend on winds, navigating their aerial vessels by adjusting the steering vanes of the giant creatures carrying them.',
+ words:[['hufwe','wind'],['zakru','zakru'],['rimo’a','medusoid']],
+ quiz:['What produces the sound of the Zeswa wind flutes?','Air currents','A clan member blowing into every flute','Water dripping into a pot']},
+{ id:'hometree', page:34, title:'Hometree and belonging', sources:[[5,17],[5,18],[6,15]],
+ text:'A Great Tree inhabited by a clan is known as a Hometree. Omatikaya and Aranahe homes make use of the tree’s natural architecture. The shared spaces and woven hammocks support everyday family life, work and social gatherings.',
+ words:[['Kelutral','Hometree'],['Utral Anawm','Great Tree'],['snonivi','single-person hammock']],
+ quiz:['When is a Great Tree called Kelutral?','When it is inhabited as Hometree','When it is cut into timber','When it grows in the ocean']},
+{ id:'songs', page:36, title:'Feelings through song', sources:[[9,6],[9,8]],
+ text:'Na’vi sometimes express their feelings through private, improvised songs in the forest. The melody may express sadness or lively appreciation of the world. Listening without an invitation is considered impolite. Drums, by contrast, commonly accompany shared celebrations and rituals.',
+ words:[['rol nì’awtu','sing alone'],['au','drum'],['way','traditional song or poem']],
+ quiz:['What should you do if you hear someone’s private song?','Respect their privacy unless invited','Join in without asking','Repeat the song to the whole clan'],images:[6166,6167]},
+{ id:'songcord', page:40, title:'A life remembered', sources:[[2,1],[9,2],[1,20]],
+ text:'A songcord is a personal record of significant life events. Each chosen bead recalls a particular memory, and a song gives voice to the sequence of memories. Its meaning may be known only to the owner and their closest loved ones. The app’s Songcord celebrates your learning milestones in a similar spirit.',
+ words:[['waytelem','songcord'],['way','traditional song or poem'],['’okrol','sung ancient history']],
+ quiz:['What does a new bead on a personal songcord represent?','A significant memory or life event','A fixed unit of money','A random decoration']},
+{ id:'stories', page:41, title:'Questions for a storyteller', sources:[[3,18],[7,8],[7,9]],
+ text:'The Sarentu travelled between clans and shared accounts of their lives. Totems are another way of preserving stories. Some honour animals; others preserve family memories or communicate with future generations. Asking about a story is a way of learning its meaning.',
+ words:[['lo’a','totem'],['Sarentu','the travelling storyteller clan'],['sarenyu','meaningful story']],
+ quiz:['What is one purpose of a Sarentu totem?','Conveying messages to future generations','Measuring currency','Replacing spoken language'],images:[6162]},
+{ id:'carrying', page:45, title:'Families and everyday objects', sources:[[7,3],[6,15],[6,16]],
+ text:'A baby carrier keeps infants close to a parent while allowing daily activities. It also gives babies opportunities to learn facial cues and gestures. A family hammock accommodates several people, while a single hammock is intended for one.',
+ words:[['prrsmung','baby carrier'],['swaynivi','family hammock'],['snonivi','single-person hammock']],
+ quiz:['How does a baby carrier support learning?','It lets infants observe parental expressions closely','It separates infants from all adults','It replaces storytelling entirely']},
+{ id:'clothing', page:49, title:'Clothing and adornment', sources:[[11,16],[11,17],[12,2],[12,3]],
+ text:'Functional clothing and ceremonial adornment are distinct categories. Loincloth patterns and colours can reflect kinship. Shawls can protect the wearer from weather or express status, while jewellery often reflects personal or clan identity.',
+ words:[['pxen','functional clothing'],['ioi','adornment or ceremonial apparel'],['tewng','loincloth'],['’are','shawl or poncho']],
+ quiz:['Which category includes ceremonial jewellery?','ioi','pxen','nivi'],images:[6160,6166]},
+{ id:'colours', page:53, title:'Colour and identity', sources:[[11,17],[11,18],[12,2]],
+ text:'Colours and woven patterns can identify a Na’vi family or clan. In many clans, leaders wear a distinctive red shade, particularly in formal garments. A leader may have different shawls for everyday use, ceremonies and mourning.',
+ words:[['tun-na-eyktan','leader-red'],['’are','shawl or poncho'],['ioi','ceremonial adornment']],
+ quiz:['Why might a leader own more than one shawl?','Different garments suit different occasions','The colour is always identical for every clan','Shawls are used as currency'],images:[6160,6167]},
+{ id:'sacred', page:56, title:'Sacred places', sources:[[2,10],[2,11],[2,12]],
+ text:'Certain living sites allow Na’vi to commune with Eywa. At the Tree of Souls, clan members may connect to the exposed roots together in a communal prayer. The shared bond expresses solidarity. The Tree of Voices is another sacred place of remembrance.',
+ words:[['Vitrautral','Tree of Souls'],['Utraya Mokri','Tree of Voices'],['Oma','spirit world'],['aho','pray']],
+ quiz:['What is the purpose of connecting together at the Tree of Souls?','Communal prayer and connection','Building a permanent road','Training a loom'],images:[6164,6161]},
+{ id:'history', page:59, title:'History held in memory', sources:[[1,20],[9,2],[3,18]],
+ text:'Na’vi oral traditions preserve historical events across generations. Elders pass down long songs about origins, past deeds and respected leaders. Travelling Sarentu also carried stories between clans, helping people share different perspectives.',
+ words:[['lì’fya','language'],['’okrol','ancient history recorded in song'],['waytelem','songcord']],
+ quiz:['How do young Na’vi learn much of their clan’s history?','By listening to elders sing and tell stories','Through a universal written newspaper','By reading metal inscriptions']},
+{ id:'patience', page:65, title:'Patience in learning', sources:[[14,1],[12,1]],
+ text:'A Na’vi proverb encourages people to allow things to develop gradually. A traditional rider’s mask is carefully fitted to its owner. Polishing its lens is understood as a lesson in patience and attention, not merely a task to finish quickly.',
+ words:[['’Ivong nìk’ong','Let it unfold slowly'],['ionar','rider’s mask'],['renten','flight mask']],
+ quiz:['What value links the proverb and making a rider’s mask?','Patience','Speed at any cost','Avoiding practice'],images:[6170]},
+{ id:'effort', page:66, title:'The value of trying', sources:[[14,1],[14,2]],
+ text:'Na’vi proverbs can use familiar activities and natural images to express practical wisdom. One proverb says that an attempt has worth regardless of its outcome. Another compares persistent effort to water gradually penetrating a stone.',
+ words:[['Flä ke flä, ley säfmi','Whether you succeed or not, the attempt has value'],['Payìl a lipx tskxeti ripx','Dripping water pierces a stone']],
+ quiz:['What do these two proverbs encourage?','Persistence even when success is uncertain','Giving up after one mistake','Avoiding every challenge']},
+{ id:'riders', page:68, title:'Iknimaya and the riders', sources:[[8,4],[8,5],[7,14]],
+ text:'For many forest clans Iknimaya marks an important transition toward adulthood. Preparation involves training, and the bond between rider and ikran matters more than simply reaching the rookery. The bond between rider and pa’li likewise allows the rider and animal to coordinate.',
+ words:[['Iknimaya','rite of passage'],['ikran','mountain banshee'],['pa’li','direhorse'],['’onglawn','joy of a first neural bond']],
+ quiz:['What is central to becoming an ikran rider?','A successful bond after preparation','Owning a ceremonial bow alone','Using a wheeled vehicle'],images:[6170,6173,6177],clip:'jake-easy-boy',watch:'Observe the interaction between the rider and animal. Which lesson concept helps explain their coordination?'},
+{ id:'laws', page:70, title:'What should be protected?', sources:[[2,3],[2,6],[3,12]],
+ text:'The Three Laws of Eywa constrain construction and resource use. The Aranahe demonstrate a related principle through their relationship with kinglor: they care for the insects and gather silk after the cocoons have hatched. The aim is to sustain the living system rather than exhaust it.',
+ words:[['Eywa','the Na’vi deity'],['meoauniaea','living in harmony with nature'],['kinglor','kinglor moth']],
+ quiz:['Which practice is compatible with the shared laws?','Using renewable plant fibres','Using metal mined from the ground','Building with stacked stone'],images:[6169]},
+{ id:'wisdom', page:73, title:'Words of wisdom', sources:[[14,1],[14,2]],
+ text:'Proverbs communicate attitudes indirectly. For example, the image of a tree being shaken and its fruit falling expresses the idea that actions have consequences. The image of someone jumping onto a thin vine warns against reckless choices.',
+ words:[['Reykìkxi utralti, zup mauti','Shake the tree, the fruit falls'],['Spä skxawng sìn ’ana aflì','A fool jumps onto a thin vine']],
+ quiz:['What is the figurative meaning of shaking the tree?','Actions have consequences','Every tree bears edible fruit','One must always climb a tree']},
+{ id:'elders', page:79, title:'The songs of the elders', sources:[[9,1],[9,2],[9,14]],
+ text:'Banquet songs can recount history, mythology and the deeds of important figures. Elders teach these works to young listeners. Social music also includes dance songs, and drums accompany many shared celebrations.',
+ words:[['way','traditional song or poem'],['’okrol','sung ancient history'],['au','drum']],
+ quiz:['What distinguishes a banquet song from an improvised private song?','It preserves shared stories and history','It is always sung in secret','It is never passed to younger listeners']},
+{ id:'toruk', page:81, title:'The last shadow', sources:[[10,7],[10,8],[12,20]],
+ text:'The great leonopteryx is known as toruk, or last shadow. It occupies a powerful place in Omatikaya songs, dances and totems. A rider who has formed the exceptionally rare bond with one is called Toruk Makto. In stories such a figure can unite clans in times of great need.',
+ words:[['toruk','great leonopteryx'],['Toruk Makto','rider of Toruk'],['lo’a','totem']],
+ quiz:['What makes the title Toruk Makto significant?','The rare bond and ability to unite clans','It means anyone who owns a bow','It names a kind of loom'],images:[6172]},
+{ id:'healers', page:86, title:'Knowledge and healing', sources:[[1,18],[3,9],[3,16],[13,8]],
+ text:'The Tawkami are known for their botanical knowledge, while the Kame’tire are respected healers and herbalists. Forest knowledge also supports everyday craft: resin from a dandetiger plant serves as a natural adhesive. These skills depend on close observation of the living world.',
+ words:[['lanutral','dandetiger plant'],['paymaut','fountain tree'],['Kame’tire','Clouded Forest clan']],
+ quiz:['Which clan is particularly known for healing and herbal knowledge?','Kame’tire','Metkayina','Tìlalim'],images:[6169]},
+{ id:'partners', page:88, title:'Partners in the living world', sources:[[3,14],[12,17],[13,3]],
+ text:'Different clans have distinctive animal partnerships. The Zeswa find shelter near zakru and use their milk. Aranahe life is closely connected to kinglor. Reef Na’vi can bond with a gill mantle to remain underwater for longer.',
+ words:[['zakru','zakru'],['kinglor','kinglor moth'],['txampaysye','gill mantle']],
+ quiz:['Which creature is particularly associated with the Aranahe?','kinglor','toruk','zakru'],images:[6176]},
+{ id:'forest', page:89, title:'Reading the forest', sources:[[13,7],[13,8],[13,9],[13,18]],
+ text:'The Na’vi identify useful plants by their traits. Resin from lanutral can join materials, and the fruit of the fountain tree provides clues about the health of the surrounding forest. Skilled foragers pay attention to these environmental signals.',
+ words:[['lanutral','dandetiger plant'],['paymaut','fountain tree'],['apxangrr','delta tree'],['atokirina’','woodsprite']],
+ quiz:['Why is the fountain tree useful to a forager?','It provides clues about the local environment','It is always safe drinking water','It makes a musical drum by itself'],images:[6169,6161]},
+{ id:'rites', page:93, title:'Milestones and ceremonial marks', sources:[[8,9],[8,12],[8,13]],
+ text:'Reef tattoos mark important milestones rather than replacing the songcord. A first tattoo commemorates a young person’s bond with a tulkun. The Return Ceremony brings the Metkayina and the returning tulkun together to share news and stories.',
+ words:[['tolu','culturally significant tattoo'],['waytelem','songcord'],['tulkun','tulkun']],
+ quiz:['What does the first reef tattoo commemorate?','A coming-of-age bond with a tulkun','Completion of a loom','The purchase of a new home'],images:[6176]},
+{ id:'reef', page:99, title:'The Way of Water', sources:[[2,16],[3,1],[6,1],[8,6],[13,3]],
+ text:'Metkayina homes hang among mangrove roots and are designed to withstand storms without damaging the trees. Their kinship with tulkun is lifelong. Reef coming-of-age rites include a bond with a tsurak and ceremonies with a tulkun sibling. The Way of Water teaches harmony with the sea.',
+ words:[['Fya’o Payä','the Way of Water'],['marui','woven dwelling'],['tsurak','skimwing'],['tulkun','tulkun']],
+ quiz:['Why are Metkayina dwellings designed to be light as well as strong?','To protect the living mangrove roots','To allow them to sink easily','To prevent people from sharing meals'],images:[6175,6176,6173],clip:'hey-marine',watch:'Observe the social interaction. Think about how communication and mutual respect matter when someone enters a different community.'}
+];
+// App learning gates, not claims about canonical Na’vi rank systems.
+// Rank names and XP thresholds stay in the existing ranksData194 array.
+const waysRanks1936 = [
+ {chapters:0,culture:0},
+ {chapters:1,culture:1,cards:['seeing'],trial:'Trial of Welcome'},
+ {chapters:2,culture:2,cards:['balance']},
+ {chapters:3,culture:3,cards:['weaving']},
+ {chapters:4,culture:4,cards:['food']},
+ {chapters:6,culture:5,cards:['wind']},
+ {chapters:8,culture:6,cards:['healers']},
+ {chapters:10,culture:7,cards:['clothing']},
+ {chapters:12,culture:8,cards:['hunt'],trial:'Trial of the Hunter'},
+ {chapters:14,culture:10,cards:['laws'],trial:'Trial of the Clan'},
+ {chapters:16,culture:12,cards:['partners'],trial:'Trial of the Direhorse'},
+ {chapters:18,culture:14,cards:['riders'],trial:'Iknimaya · Trial of the Rider'},
+ {chapters:22,culture:16,cards:['reef'],trial:'Trial of the Sea'},
+ {chapters:26,culture:19,cards:['forest','hunt'],trial:'Trial of the Forest'},
+ {chapters:34,culture:ways1936.length,cards:['toruk','songcord','wisdom'],trial:'Trial of the Last Shadow'}
+];
+// Keep late specialist material accessible when the relevant early grammar is introduced.
+ways1936.find(c=>c.id==='healers').page=34;
+ways1936.push({id:'sea-kinship',page:56,title:'Homes beside the sea',sources:[[3,1],[6,1],[8,6]],text:'Metkayina homes are built among mangrove roots. The people maintain lifelong relationships with tulkun, and their rites of passage mark those relationships as well as bonds with marine animals. The community depends on protecting the sea and the trees that support its dwellings.',words:[['marui','woven dwelling'],['tsurak','skimwing'],['tulkun','tulkun']],quiz:['What supports a Metkayina village?','Living mangrove roots','Stacked stone towers','Metal bridges'],images:[6175,6176]});
+waysRanks1936[6].chapters=10;
+waysRanks1936[7].chapters=17;
+waysRanks1936[8].chapters=18;
+waysRanks1936[9].chapters=19;waysRanks1936[9].cards=['hunt','balance','clans'];
+waysRanks1936[10].chapters=20;waysRanks1936[10].cards=['bond'];
+waysRanks1936[11].chapters=23;
+waysRanks1936[12].chapters=24;waysRanks1936[12].cards=['sea-kinship'];
+waysRanks1936[13].chapters=31;
+waysRanks1936[14].culture=ways1936.length;
+// These short, source-attested Na’vi expressions are taught before reading checks.
+const waysReading1936={seeing:['Oel ngati kameie','I See you'],songs:['rol nì’awtu','sing alone'],patience:['’Ivong nìk’ong','Let it unfold slowly'],effort:['Flä ke flä, ley säfmi','Whether you succeed or not, the attempt has value'],wisdom:['Reykìkxi utralti, zup mauti','Shake the tree, the fruit falls'],reef:['Fya’o Payä','the Way of Water']};
+// The supplied marine greeting clip belongs with greetings, not the reef lesson.
+ways1936.find(c=>c.id==='seeing').clip='hey-marine';
+ways1936.find(c=>c.id==='seeing').watch='Notice how the two characters address and react to one another. Compare an everyday greeting with the deeper concept of Seeing.';
+delete ways1936.find(c=>c.id==='reef').clip;delete ways1936.find(c=>c.id==='reef').watch;
