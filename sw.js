@@ -1,5 +1,5 @@
-// 20.5: Foundations of Fluency.
-const CACHE='navi-path-v20-05-foundations-of-fluency', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
+// 20.6: Wildlife and Living Scenes.
+const CACHE='navi-path-v20-06-wildlife-scenes', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
 const sameScope=u=>u.origin===ROOT.origin&&u.pathname.startsWith(ROOT.pathname);
 async function getCache(){try{return await caches.open(CACHE)}catch{return null}}
 async function read(key){try{const c=await getCache();const hit=c&&await c.match(key);if(hit)return hit;for(const name of (await caches.keys()).reverse()){if(!name.startsWith('navi-path-')||name===CACHE)continue;const old=await caches.open(name),r=await old.match(key);if(r)return r}}catch{}return null}
