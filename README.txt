@@ -1,9 +1,23 @@
-NA’VI v20.4 — Hybrid Audio (update from v20.3 Living Scenes)
+NA’VI v20.5 — FOUNDATIONS OF FLUENCY
 
-Upload ONLY index.html and sw.js to the root of your existing GitHub Pages repository. Do not delete any other assets or clear browser storage. Existing v20.3 scene videos and older assets are still required. This is an incremental update, not a standalone full app.
+INSTALL (GitHub Pages)
+1. Back up progress and personal recordings using the existing app settings.
+2. Replace only index.html and sw.js at the root of the existing repository.
+3. Commit and reload the same site address. If the old version persists, reload again after the new service worker activates.
+4. Open Practice > Foundations of Fluency. Keep the original media files, source JSON packs, dictionary audio, and other assets in the repository.
+5. Do not clear site data. No storage keys, prior lesson IDs, or private dialogue IndexedDB store are changed.
 
-Download Navi-Dialogue-Private-Import.json separately to your device. Do NOT commit it to a public repository. After the app updates, open Settings > Word & Phrase Recordings > Dialogue audio library · private review. Import the JSON, preview each excerpt, and approve only recordings whose full wording and cut boundaries you personally checked. There are 93 unverified excerpts. Drafts are never used automatically. Import and approvals are stored in a separate IndexedDB on this device; repeat on other devices.
+WHAT CHANGED
+- Protected one question variant for each eligible concept allocated to each compact workbook round (325 rounds checked in browser). Existing adaptive review is appended instead of replacing required content.
+- Mastery evidence guides choice vs. recall vs. construction variants where available; older saved progress and scores are retained. New exercises also have a separate catch-up hub.
+- 77 new source-derived grammar/application drills, 8 reading passages, 14 cultural questions, and 3 contextual scene prompts; dialogue comprehension and exact-reference listening practice.
+- 90 workbook contents objectives mapped to indexed exercises, including adapted drills for workbook exercise headings. Not a full answer key for every original exercise item.
+- Clarified lexical distinctions; normalized apostrophe typography, case, spacing and final punctuation while retaining lexical accents. Selected valid case/word-order variants are explicitly listed. Does not constitute a complete grammar parser.
+- Vocabulary evidence panel covers original source bank and currently loaded vocabulary. Audit statuses distinguish literal source/dictionary matches from items needing manual review.
 
-Existing exact references take priority, then approved dialogue excerpts, then existing assembled references, then optional synthetic playback (where no reference is available). Synthetic audio uses browser speech synthesis, English locale, approximate Na’vi pronunciation, and is not scored listening or isolated alphabet reference audio. Browser/OS speech synthesis may be unavailable. No online TTS API is used.
-
-Obtain redistribution permission before publishing the source audio. No MP3s are included in the public update.
+AUDIT LIMITATIONS
+- 537 vocabulary audit rows (including 371 original source-bank pairs, seed and current runtime entries; duplicates across sources retained). Automated cross-check against supplied workbook and dictionary PDF is not certification of every translation or POS. Uncertain entries are marked for review.
+- All 264 cultural pages inventoried and existing indexed questions flagged for manual semantic review. 14 new source-checked cultural questions added; many pages are reading-only or illustrations and do not yet have dedicated scored questions.
+- 93/93 audio clip intervals are within original MP3 durations. Spoken labels and cut edges are not acoustically verified. No private recording automatically approved or republished. Existing private review and synthetic fallback retained.
+- Representative video frames inspected; 3 unambiguous action/movement exercises added. Full device/media playback remains untested.
+- Browser smoke test used about:blank with emulated local storage because ordinary navigation is blocked in this environment. Tested startup, full compact-bank selection and reading rendering; not a live GitHub deployment or real device/storage migration test.
