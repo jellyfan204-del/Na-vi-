@@ -1,5 +1,5 @@
-// 24.7: Noun Lesson Recovery.
-const CACHE='navi-path-v24-07-noun-lesson-recovery', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
+// 24.8: Living Offline Language.
+const CACHE='navi-path-v24-08-living-offline-language', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
 const sameScope=u=>u.origin===ROOT.origin&&u.pathname.startsWith(ROOT.pathname);
 async function getCache(){try{return await caches.open(CACHE)}catch{return null}}
 async function read(key){try{const c=await getCache();const hit=c&&await c.match(key);if(hit)return hit;for(const name of (await caches.keys()).reverse()){if(!name.startsWith('navi-path-')||name===CACHE)continue;const old=await caches.open(name),r=await old.match(key);if(r)return r}}catch{}return null}
