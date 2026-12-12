@@ -1,5 +1,5 @@
-// 25.3: Cases in Practice.
-const CACHE='navi-path-v25-03-cases-in-practice', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
+// 25.4: Understanding the Cases.
+const CACHE='navi-path-v25-04-understanding-cases', ROOT=new URL('./',self.registration.scope), INDEX=new URL('index.html',ROOT).href;
 const sameScope=u=>u.origin===ROOT.origin&&u.pathname.startsWith(ROOT.pathname);
 async function getCache(){try{return await caches.open(CACHE)}catch{return null}}
 async function read(key){try{const c=await getCache();const hit=c&&await c.match(key);if(hit)return hit;for(const name of (await caches.keys()).reverse()){if(!name.startsWith('navi-path-')||name===CACHE)continue;const old=await caches.open(name),r=await old.match(key);if(r)return r}}catch{}return null}
